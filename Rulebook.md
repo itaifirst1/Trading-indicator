@@ -51,15 +51,6 @@ The indicator draws this as a red horizontal line extending right from the signa
 2.4 Take profit — depends on the setup tag in the alert
 The indicator labels each signal with one of six tags: TrendL, TrendS, MR-L, MR-S, POC-L, POC-S. The TP rule changes per tag:
 
-Step 1 — Calculate your 1R (initial risk)
-1R = |entry − stop|
-Step 2 — Apply the right TP rule
-Tag	TP Rule	Example (entry 29540, stop 29499.50, 1R = 40.50)
-TrendL / TrendS	Entry ± (1.5R) on 5m/15m/1H
-Entry ± (2.0R) on 4H	1H long: TP = 29540 + (40.50 × 1.5) = 29601.00
-POC-L / POC-S	Same as Trend (1.5R / 2R)	Same as above
-MR-L / MR-S	TP = previous-session POC (magenta line on chart) IF it's in the right direction. Otherwise fall back to 1.5R (5m/15m/1H) or 2R (4H).	If prev POC = 29620 (above entry, valid for long): TP = 29620.00
-The indicator draws the TP as a green horizontal line extending right. Use that exact level.
 
 2.5 Order placement (recommended structure)
 Place this as a bracket order (OCO — One-Cancels-Other):
